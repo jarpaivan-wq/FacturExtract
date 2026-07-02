@@ -1,0 +1,29 @@
+# Environment / secrets
+.env
+
+# Output data (client invoices - never commit)
+facturas/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+venv/
+.venv/
+
+# Claude Code local config
+.claude/
+
+# Internal design docs (not for public repo)
+Diseño del agente/
+
+# Real invoices used for testing - contain PII
+Imagenes de prueba/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
