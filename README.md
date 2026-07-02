@@ -14,7 +14,7 @@ FacturExtract uses a **dual-model architecture** to balance quality and cost:
 | `claude-haiku-4-5` | Orchestration — runs the agentic tool loop (validation, saving) |
 
 **Processing flow:**
-1. User loads image(s) via drag & drop in the GUI
+1. User clicks the upload box and selects the invoice image(s) to process
 2. Optionally groups 2 images belonging to the same invoice
 3. Image(s) converted to Base64 and sent to Sonnet for visual extraction
 4. Sonnet extracts all fields in one call (max 2,000 tokens)
@@ -26,7 +26,7 @@ FacturExtract uses a **dual-model architecture** to balance quality and cost:
 
 ## Features
 
-- Tkinter GUI with drag & drop image loading
+- Tkinter GUI with simple click-to-select image loading
 - Groups 2 photos into a single invoice (for long invoices split across shots)
 - Real-time, color-coded log panel
 - Threaded processing (GUI stays responsive)
@@ -91,7 +91,7 @@ pytest -v -m "not slow"      # skip tests that hit the real API
 ## Screenshots
 
 ![FacturExtract GUI — invoice processing and cost summary](screenshots/gui.png)
-*Main interface: drag & drop invoice loading, real-time processing log, and token cost breakdown.*
+*Main interface: click-to-select invoice loading, real-time processing log, and token cost breakdown.*
 
 ## Known limitations
 
